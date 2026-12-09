@@ -49,7 +49,8 @@ npm test
 2. Production Batches Screen
 <img width="1024" height="768" alt="productionBatches" src="https://github.com/user-attachments/assets/f4027a7f-31a6-4eb5-95b8-4380ee4410fd" />
 3. Quality Review Screen
-<img width="1024" height="768" alt="productionBatches" src="https://github.com/user-attachments/assets/8d2d7a8e-e701-4188-abf5-b306d323f23f" />
+<img width="1024" height="768" alt="qualityReview" src="https://github.com/user-attachments/assets/96ca1ee9-2e3b-40e3-9e73-60db4ade0d9a" />
+
 
 
 
