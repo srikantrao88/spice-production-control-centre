@@ -1,4 +1,4 @@
-# ADIGE RASAA – Production Control Centre
+# Spice – Production Control Centre
 
 A responsive internal production workspace for monitoring spice-powder batches, following manufacturing stages and recording an illustrative quality-review workflow. It is a frontend engineering exercise built around a deliberately small domain model and a reducer that owns workflow rules.
 
