@@ -43,6 +43,16 @@ npm test
 - **Batch details** – batch summary, lifecycle progress, stage history, illustrative quality checklist and activity history. Valid next-stage transitions can be advanced from this view.
 - **Quality review** – pass/fail each illustrative check, enter reviewer notes, approve only when every check has passed, or reject and place the batch on hold.
 
+## Screens
+1. Overview Screen
+<img width="1024" height="768" alt="overviewScreen" src="https://github.com/user-attachments/assets/ab2c2940-ec6d-4a60-b94e-e8225782fd53" />
+2. Production Batches Screen
+<img width="1024" height="768" alt="productionBatches" src="https://github.com/user-attachments/assets/f4027a7f-31a6-4eb5-95b8-4380ee4410fd" />
+3. Quality Review Screen
+<img width="1024" height="768" alt="productionBatches" src="https://github.com/user-attachments/assets/8d2d7a8e-e701-4188-abf5-b306d323f23f" />
+
+
+
 ## Architecture
 
 ```text
